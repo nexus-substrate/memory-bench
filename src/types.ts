@@ -94,7 +94,7 @@ export const MemoryStatsResponseSchema = z.object({
   backends: BackendsSchema,
   session: SessionStatsSchema,
   belief: BeliefStatsSchema,
-  typed: z.unknown().nullable(),
+  typed: z.unknown().nullable().optional(),
   mobimem: MobimemStatsSchema,
   decay: DecayStatsSchema,
   collectedAt: z.string(),
